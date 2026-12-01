@@ -207,6 +207,10 @@
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/aviso-tj-n-118-2026-cronograma-do-lxii-concurso-publico-aj.pdf"
     },
     {
+      "title": "Comunicado - Inclusão Sub Judice",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-filipe-de-melo-analista-2-liminar.pdf"
+    },
+    {
       "title": "Comunicado - Inclusão (atualizado em 16/10/2026)",
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-sub-judice-fabiana-mello-paes-barreto-resultado-final-decisao-final_1610_0.pdf"
     },
@@ -397,10 +401,6 @@
     {
       "title": "Resultado Preliminar da Prova Objetiva (retificado em 27/03/2026)",
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/397-tjrj-analista-resultado-preliminar-prova-objetiva.pdf"
-    },
-    {
-      "title": "Gabarito Oficial Definitivo da Prova Objetiva",
-      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tjrj-analista-gabarito-definitivo.pdf"
     }
   ],
   "matches": [
@@ -6775,7 +6775,39 @@
       "source": "djerj_search",
       "detected_at": "2026-11-30T11:10:53.079907",
       "id": "djerj_00f7219f0171cfe3"
+    },
+    {
+      "title": "Mencao no DJERJ de 01/12/2026 (Pag. 51)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=01%2F12%2F2026&caderno=A&pagina=51",
+      "snippet": "dia 01/12/2026, caderno I - Administrativo, página 51, nrpagina 1",
+      "date": "2026-12-01",
+      "pagina": "51",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 01/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-01T04:35:32.070256",
+      "id": "djerj_d4ea2f1a43c169e4"
+    },
+    {
+      "title": "Mencao no DJERJ de 01/12/2026 (Pag. 90)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=01%2F12%2F2026&caderno=A&pagina=90",
+      "snippet": "dia 01/12/2026, caderno I - Administrativo, página 90, nrpagina 1",
+      "date": "2026-12-01",
+      "pagina": "90",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 01/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-01T04:35:32.070291",
+      "id": "djerj_71cdf13ddfbfc00f"
     }
   ],
-  "last_update": "30/11/2026 11:10:53"
+  "last_update": "01/12/2026 04:35:32"
 }

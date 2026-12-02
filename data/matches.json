@@ -6402,5 +6402,37 @@
     "source": "djerj_search",
     "detected_at": "2026-12-01T04:35:32.070291",
     "id": "djerj_71cdf13ddfbfc00f"
+  },
+  {
+    "title": "Mencao no DJERJ de 02/12/2026 (Pag. 20)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=02%2F12%2F2026&caderno=A&pagina=20",
+    "snippet": "dia 02/12/2026, caderno I - Administrativo, página 20, nrpagina 1",
+    "date": "2026-12-02",
+    "pagina": "20",
+    "caderno": "A",
+    "keyword": "CONVOCAÇÃO",
+    "matched_keywords": [
+      "CONVOCAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 02/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-02T12:21:51.729759",
+    "id": "djerj_c28f47f98ca9053e"
+  },
+  {
+    "title": "Mencao no DJERJ de 02/12/2026 (Pag. 19)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=02%2F12%2F2026&caderno=A&pagina=19",
+    "snippet": "dia 02/12/2026, caderno I - Administrativo, página 19, nrpagina 1",
+    "date": "2026-12-02",
+    "pagina": "19",
+    "caderno": "A",
+    "keyword": "CONVOCAÇÃO",
+    "matched_keywords": [
+      "CONVOCAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 02/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-02T12:21:51.729792",
+    "id": "djerj_3e7ff238f67a04ce"
   }
 ]

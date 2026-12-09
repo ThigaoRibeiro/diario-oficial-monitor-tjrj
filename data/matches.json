@@ -6740,5 +6740,37 @@
     "source": "djerj_search",
     "detected_at": "2026-12-07T11:03:38.606302",
     "id": "djerj_7b540fbc1ddd426d"
+  },
+  {
+    "title": "Mencao no DJERJ de 09/12/2026 (Pag. 22)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=09%2F12%2F2026&caderno=A&pagina=22",
+    "snippet": "dia 09/12/2026, caderno I - Administrativo, página 22, nrpagina 1",
+    "date": "2026-12-09",
+    "pagina": "22",
+    "caderno": "A",
+    "keyword": "ENGENHEIRO DE DADOS",
+    "matched_keywords": [
+      "ENGENHEIRO DE DADOS"
+    ],
+    "search_info": "Você fez uma busca pelo texto ENGENHEIRO DE DADOS no diário publicado em 09/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-09T00:36:47.065794",
+    "id": "djerj_061f76b97f506e33"
+  },
+  {
+    "title": "Mencao no DJERJ de 09/12/2026 (Pag. 47)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=09%2F12%2F2026&caderno=A&pagina=47",
+    "snippet": "dia 09/12/2026, caderno I - Administrativo, página 47, nrpagina 1",
+    "date": "2026-12-09",
+    "pagina": "47",
+    "caderno": "A",
+    "keyword": "CONVOCAÇÃO",
+    "matched_keywords": [
+      "CONVOCAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 09/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-09T00:36:47.065822",
+    "id": "djerj_f5a185ac297d280b"
   }
 ]

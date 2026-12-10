@@ -6772,5 +6772,21 @@
     "source": "djerj_search",
     "detected_at": "2026-12-09T00:36:47.065822",
     "id": "djerj_f5a185ac297d280b"
+  },
+  {
+    "title": "Mencao no DJERJ de 10/12/2026 (Pag. 8)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=10%2F12%2F2026&caderno=A&pagina=8",
+    "snippet": "dia 10/12/2026, caderno I - Administrativo, página 8, nrpagina 1",
+    "date": "2026-12-10",
+    "pagina": "8",
+    "caderno": "A",
+    "keyword": "NOMEAÇÃO",
+    "matched_keywords": [
+      "NOMEAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 10/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-10T04:58:51.988801",
+    "id": "djerj_917d2c1365683c5c"
   }
 ]

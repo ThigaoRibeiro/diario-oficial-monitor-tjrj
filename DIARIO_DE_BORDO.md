@@ -21,7 +21,7 @@ Este documento centraliza o perfil do candidato, as regras de negócio de acompa
   2. **2º lugar:** Bruno Tourinho Tomas *(Convocado em 21/08/2026; Nomeado na Portaria nº 2871/2026 de 24/09/2026 - Matrícula 01/36509)*
 - **Posição do Thiago:** 11º lugar.
 - **Distância da fila:** Faltam **9 convocações** para alcançar o Thiago.
-- **Panorama Geral do Concurso (Outros Cargos):** O concurso está altamente ativo (já na **Convocação nº 35/2026** de 13/10/2026, com exames médicos em curso de 16/10 a 26/10/2026). Centenas de candidatos já foram convocados em cargos de grande escala (Técnico Judiciário, Analista Sem Especialidade, Oficial de Justiça, Assistente Social, Psicólogo, Contador e Cientista de Dados). Como os 2 primeiros de Engenheiro de Dados assumiram (sem desistências), a fila de TI aguarda deliberação da administração para convocação da próxima turma do Cadastro de Reserva.
+- **Panorama Geral do Concurso (Outros Cargos):** O concurso manteve ritmo forte até a **Convocação nº 40/2026** (publicada em 18/11/2026), seguindo cadência regular de 13 a 21 dias entre grandes levas (Conv. 31 em 11/09 → Conv. 32 em 24/09 → Conv. 35 em 13/10 → Conv. 39 em 03/11 → Conv. 40 em 18/11). Não houve novas convocações desde 18/11 porque a Convocação 40 foi volumosa, com exames médicos estendendo-se de 23/11 a **07/12/2026** e cerimônia de nomeação/início do estágio probatório marcada para **15/12/2026 (11h)**, às vésperas do recesso forense (**20/12/2026 a 06/01/2027**). Como os 2 primeiros de Engenheiro de Dados assumiram (sem desistências), a fila aguarda a retomada das novas levas do Cadastro de Reserva (tendência para início de 2027).
 
 ---
 
@@ -73,8 +73,9 @@ Sempre que o usuário iniciar uma conversa ou perguntar sobre o concurso / convo
 ---
 
 ## 📌 Status das Etapas e Análise de Probabilidade
-- **Fase Atual (Novembro/2026):** Publicadas sucessivamente as **Convocações nº 39/2026** e **nº 40/2026** (esta última em 18/11/2026), convocando sucessivas levas para diversas áreas de Tecnologia da Informação (DGTEC) com exames agendados para o final de novembro e início de dezembro/2026.
-- **Projeção para Engenharia de Dados:** Com apenas 5 meses de homologação do concurso (vigência até meados de 2028, prorrogável até 2030) e convocações de TI já atingindo o 14º colocado em Gestão e o 18º colocado em Negócios, a probabilidade de chamamento do Thiago (11º lugar) segue **muito alta e plenamente favorável** durante a validade do certame.
+- **Fase Atual (Dezembro/2026):** Concluída a fase de exames médicos da **Convocação nº 40/2026** (23/11 a 07/12/2026), com cerimônia de nomeação e início do estágio probatório agendados para **15/12/2026**, às 11h, no Plenário Ministro Waldemar Zveiter. Sem novas convocações para nenhum cargo desde 18/11/2026 em razão do encerramento dessa turma e da proximidade do recesso forense (**20/12/2026 a 06/01/2027**) e fechamento orçamentário de 2026.
+- **Cadência Histórica de Convocações:** Conv. 31 (11/09) → Conv. 32 (24/09, +13d) → Conv. 35 (13/10, +19d) → Conv. 39 (03/11, +21d) → Conv. 40 (18/11, +15d). Expectativa natural de retomada de novas chamadas após a virada do ano/orçamento de **2027** (ou editais tardios já com exames para janeiro).
+- **Projeção para Engenharia de Dados:** Com apenas 6 meses de homologação do concurso (vigência até meados de 2028, prorrogável até 2030) e convocações de TI nas levas 39 e 40 já atingindo o 14º colocado em Gestão de TIC, 15º em Sistemas e 18º em Negócios, a probabilidade de chamamento do Thiago (11º lugar) segue **muito alta e plenamente favorável** durante a validade do certame.
 
 
 

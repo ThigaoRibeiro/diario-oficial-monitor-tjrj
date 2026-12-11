@@ -6852,5 +6852,15 @@
     "source": "djerj_search",
     "detected_at": "2026-12-11T07:02:41.954853",
     "id": "djerj_baf976fd8cff5af8"
+  },
+  {
+    "title": "Convocação nº 42/2026",
+    "url": "https://www.tjrj.jus.br/documents/d/guest/convocacao_n_42-2026_djerj_de_11-12-2026",
+    "matched_keywords": [
+      "CONVOCAÇÃO"
+    ],
+    "source": "tjrj_portal",
+    "detected_at": "2026-12-11T17:43:40.005410",
+    "id": "tjrj_785c37cddadd3aa6"
   }
 ]

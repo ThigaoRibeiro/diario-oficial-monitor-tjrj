@@ -7193,7 +7193,71 @@
       "source": "djerj_search",
       "detected_at": "2026-12-10T04:58:51.988801",
       "id": "djerj_917d2c1365683c5c"
+    },
+    {
+      "title": "Mencao no DJERJ de 11/12/2026 (Pag. 2)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=11%2F12%2F2026&caderno=A&pagina=2",
+      "snippet": "dia 11/12/2026, caderno I - Administrativo, página 2, nrpagina 1",
+      "date": "2026-12-11",
+      "pagina": "2",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 11/12/2026 . (total de 3 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-11T07:02:41.954803",
+      "id": "djerj_9895b564c17a5379"
+    },
+    {
+      "title": "Mencao no DJERJ de 11/12/2026 (Pag. 44)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=11%2F12%2F2026&caderno=A&pagina=44",
+      "snippet": "dia 11/12/2026, caderno I - Administrativo, página 44, nrpagina 1",
+      "date": "2026-12-11",
+      "pagina": "44",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 11/12/2026 . (total de 3 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-11T07:02:41.954845",
+      "id": "djerj_5c63bda67474e15c"
+    },
+    {
+      "title": "Mencao no DJERJ de 11/12/2026 (Pag. 9)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=11%2F12%2F2026&caderno=A&pagina=9",
+      "snippet": "dia 11/12/2026, caderno I - Administrativo, página 9, nrpagina 1",
+      "date": "2026-12-11",
+      "pagina": "9",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 11/12/2026 . (total de 3 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-11T07:02:41.954849",
+      "id": "djerj_ded453364aee3d24"
+    },
+    {
+      "title": "Mencao no DJERJ de 11/12/2026 (Pag. 10)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=11%2F12%2F2026&caderno=A&pagina=10",
+      "snippet": "dia 11/12/2026, caderno I - Administrativo, página 10, nrpagina 1",
+      "date": "2026-12-11",
+      "pagina": "10",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 11/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-11T07:02:41.954853",
+      "id": "djerj_baf976fd8cff5af8"
     }
   ],
-  "last_update": "10/12/2026 16:27:13"
+  "last_update": "11/12/2026 07:02:41"
 }

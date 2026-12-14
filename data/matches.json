@@ -6862,5 +6862,22 @@
     "source": "tjrj_portal",
     "detected_at": "2026-12-11T17:43:40.005410",
     "id": "tjrj_785c37cddadd3aa6"
+  },
+  {
+    "title": "Mencao no DJERJ de 14/12/2026 (Pag. 154)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=14%2F12%2F2026&caderno=A&pagina=154",
+    "snippet": "dia 14/12/2026, caderno I - Administrativo, página 154, nrpagina 1",
+    "date": "2026-12-14",
+    "pagina": "154",
+    "caderno": "A",
+    "keyword": "ENGENHEIRO DE DADOS",
+    "matched_keywords": [
+      "ENGENHEIRO DE DADOS",
+      "ANALISTA JUDICIÁRIO - ENGENHEIRO DE DADOS"
+    ],
+    "search_info": "Você fez uma busca pelo texto ENGENHEIRO DE DADOS no diário publicado em 14/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-14T04:55:29.820617",
+    "id": "djerj_a82828bb26699e4d"
   }
 ]

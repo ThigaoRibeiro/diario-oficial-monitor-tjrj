@@ -208,6 +208,14 @@
     },
     {
       "title": "Comunicado - Inclusão Sub Judice",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-rj-comunicado-thalita-cristina-ferreira-martins-1.pdf"
+    },
+    {
+      "title": "Comunicado - Inclusão Sub Judice",
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/tj-rj-comunicado_thiago-nicolau-da-silva-1.pdf"
+    },
+    {
+      "title": "Comunicado - Inclusão Sub Judice",
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/comunicado-inclusao-sub-judice-filipe-de-melo-analista-2-liminar.pdf"
     },
     {
@@ -393,14 +401,6 @@
     {
       "title": "Aviso TJ nº 94/2026 - Cronograma Previsto",
       "url": "https://conhecimento.fgv.br/sites/default/files/concursos/aviso-tj-n-94-2026-cronograma-do-lxii-concurso-publico.pdf"
-    },
-    {
-      "title": "5ª Retificação",
-      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/5a-retificacao-edital-de-abertura-tjrj-analista-judiciario-06.03.2026.pdf"
-    },
-    {
-      "title": "Resultado Preliminar da Prova Objetiva (retificado em 27/03/2026)",
-      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/397-tjrj-analista-resultado-preliminar-prova-objetiva.pdf"
     }
   ],
   "matches": [
@@ -7284,7 +7284,55 @@
       "source": "djerj_search",
       "detected_at": "2026-12-14T04:55:29.820617",
       "id": "djerj_a82828bb26699e4d"
+    },
+    {
+      "title": "Mencao no DJERJ de 15/12/2026 (Pag. 100)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=15%2F12%2F2026&caderno=A&pagina=100",
+      "snippet": "dia 15/12/2026, caderno I - Administrativo, página 100, nrpagina 1",
+      "date": "2026-12-15",
+      "pagina": "100",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 15/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-15T11:17:39.856740",
+      "id": "djerj_d018d1b2114dba81"
+    },
+    {
+      "title": "Mencao no DJERJ de 15/12/2026 (Pag. 95)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=15%2F12%2F2026&caderno=A&pagina=95",
+      "snippet": "dia 15/12/2026, caderno I - Administrativo, página 95, nrpagina 1",
+      "date": "2026-12-15",
+      "pagina": "95",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 15/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-15T11:17:39.856775",
+      "id": "djerj_c9fc355734b45356"
+    },
+    {
+      "title": "Mencao no DJERJ de 15/12/2026 (Pag. 2)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=15%2F12%2F2026&caderno=A&pagina=2",
+      "snippet": "dia 15/12/2026, caderno I - Administrativo, página 2, nrpagina 1",
+      "date": "2026-12-15",
+      "pagina": "2",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 15/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-15T11:17:39.856782",
+      "id": "djerj_2e8d507bf6db709c"
     }
   ],
-  "last_update": "14/12/2026 16:56:57"
+  "last_update": "15/12/2026 11:17:39"
 }

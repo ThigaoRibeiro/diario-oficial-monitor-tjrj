@@ -7071,5 +7071,53 @@
     "source": "djerj_search",
     "detected_at": "2026-12-17T08:07:20.059579",
     "id": "djerj_8a1a6498eb998f81"
+  },
+  {
+    "title": "Mencao no DJERJ de 21/12/2026 (Pag. 2)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=21%2F12%2F2026&caderno=A&pagina=2",
+    "snippet": "dia 21/12/2026, caderno I - Administrativo, página 2, nrpagina 1",
+    "date": "2026-12-21",
+    "pagina": "2",
+    "caderno": "A",
+    "keyword": "CONVOCAÇÃO",
+    "matched_keywords": [
+      "CONVOCAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 21/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-21T08:30:05.700038",
+    "id": "djerj_7f0f0c23438b7546"
+  },
+  {
+    "title": "Mencao no DJERJ de 21/12/2026 (Pag. 89)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=21%2F12%2F2026&caderno=A&pagina=89",
+    "snippet": "dia 21/12/2026, caderno I - Administrativo, página 89, nrpagina 1",
+    "date": "2026-12-21",
+    "pagina": "89",
+    "caderno": "A",
+    "keyword": "NOMEAÇÃO",
+    "matched_keywords": [
+      "NOMEAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 21/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-21T08:30:05.700071",
+    "id": "djerj_21f4d6b51e2222a1"
+  },
+  {
+    "title": "Mencao no DJERJ de 18/12/2026 (Pag. 121)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=18%2F12%2F2026&caderno=A&pagina=121",
+    "snippet": "dia 18/12/2026, caderno I - Administrativo, página 121, nrpagina 1",
+    "date": "2026-12-18",
+    "pagina": "121",
+    "caderno": "A",
+    "keyword": "ENGENHEIRO DE DADOS",
+    "matched_keywords": [
+      "ENGENHEIRO DE DADOS"
+    ],
+    "search_info": "Você fez uma busca pelo texto ENGENHEIRO DE DADOS no diário publicado em 18/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-21T08:30:05.700076",
+    "id": "djerj_5777d235733871d3"
   }
 ]

@@ -7524,7 +7524,39 @@
       "source": "djerj_search",
       "detected_at": "2026-12-21T08:30:05.700076",
       "id": "djerj_5777d235733871d3"
+    },
+    {
+      "title": "Mencao no DJERJ de 22/12/2026 (Pag. 87)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=22%2F12%2F2026&caderno=A&pagina=87",
+      "snippet": "dia 22/12/2026, caderno I - Administrativo, página 87, nrpagina 1",
+      "date": "2026-12-22",
+      "pagina": "87",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 22/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-22T08:32:37.459161",
+      "id": "djerj_3637e785d497c1db"
+    },
+    {
+      "title": "Mencao no DJERJ de 22/12/2026 (Pag. 3)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=22%2F12%2F2026&caderno=A&pagina=3",
+      "snippet": "dia 22/12/2026, caderno I - Administrativo, página 3, nrpagina 1",
+      "date": "2026-12-22",
+      "pagina": "3",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 22/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-22T08:32:37.459192",
+      "id": "djerj_f1ebb6435c7c21b4"
     }
   ],
-  "last_update": "21/12/2026 21:59:12"
+  "last_update": "22/12/2026 08:32:37"
 }

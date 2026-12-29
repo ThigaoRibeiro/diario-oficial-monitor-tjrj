@@ -7668,7 +7668,55 @@
       "source": "djerj_search",
       "detected_at": "2026-12-28T09:25:50.504957",
       "id": "djerj_84aa3fd38556105c"
+    },
+    {
+      "title": "Mencao no DJERJ de 29/12/2026 (Pag. 74)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=29%2F12%2F2026&caderno=A&pagina=74",
+      "snippet": "dia 29/12/2026, caderno I - Administrativo, página 74, nrpagina 1",
+      "date": "2026-12-29",
+      "pagina": "74",
+      "caderno": "A",
+      "keyword": "CONVOCAÇÃO",
+      "matched_keywords": [
+        "CONVOCAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto CONVOCAÇÃO no diário publicado em 29/12/2026 . (total de 1 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-29T09:10:56.454653",
+      "id": "djerj_e0271655c39cbb26"
+    },
+    {
+      "title": "Mencao no DJERJ de 29/12/2026 (Pag. 56)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=29%2F12%2F2026&caderno=A&pagina=56",
+      "snippet": "dia 29/12/2026, caderno I - Administrativo, página 56, nrpagina 1",
+      "date": "2026-12-29",
+      "pagina": "56",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 29/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-29T09:10:56.454683",
+      "id": "djerj_0fa1157b57d0dcd6"
+    },
+    {
+      "title": "Mencao no DJERJ de 29/12/2026 (Pag. 45)",
+      "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=29%2F12%2F2026&caderno=A&pagina=45",
+      "snippet": "dia 29/12/2026, caderno I - Administrativo, página 45, nrpagina 1",
+      "date": "2026-12-29",
+      "pagina": "45",
+      "caderno": "A",
+      "keyword": "NOMEAÇÃO",
+      "matched_keywords": [
+        "NOMEAÇÃO"
+      ],
+      "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 29/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+      "source": "djerj_search",
+      "detected_at": "2026-12-29T09:10:56.454687",
+      "id": "djerj_c022c25d5ed2e9b7"
     }
   ],
-  "last_update": "28/12/2026 23:43:04"
+  "last_update": "29/12/2026 09:10:56"
 }

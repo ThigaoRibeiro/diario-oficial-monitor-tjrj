@@ -7311,5 +7311,37 @@
     "source": "djerj_search",
     "detected_at": "2026-12-29T09:10:56.454687",
     "id": "djerj_c022c25d5ed2e9b7"
+  },
+  {
+    "title": "Mencao no DJERJ de 30/12/2026 (Pag. 38)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=30%2F12%2F2026&caderno=A&pagina=38",
+    "snippet": "dia 30/12/2026, caderno I - Administrativo, página 38, nrpagina 1",
+    "date": "2026-12-30",
+    "pagina": "38",
+    "caderno": "A",
+    "keyword": "NOMEAÇÃO",
+    "matched_keywords": [
+      "NOMEAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 30/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-30T09:01:28.454613",
+    "id": "djerj_a2f39dbd2bdd7b8a"
+  },
+  {
+    "title": "Mencao no DJERJ de 30/12/2026 (Pag. 27)",
+    "url": "https://www3.tjrj.jus.br/consultadje/consultaDJE.aspx?dtPub=30%2F12%2F2026&caderno=A&pagina=27",
+    "snippet": "dia 30/12/2026, caderno I - Administrativo, página 27, nrpagina 1",
+    "date": "2026-12-30",
+    "pagina": "27",
+    "caderno": "A",
+    "keyword": "NOMEAÇÃO",
+    "matched_keywords": [
+      "NOMEAÇÃO"
+    ],
+    "search_info": "Você fez uma busca pelo texto NOMEAÇÃO no diário publicado em 30/12/2026 . (total de 2 registros, com mais de uma ocorrência por registro).",
+    "source": "djerj_search",
+    "detected_at": "2026-12-30T09:01:28.454646",
+    "id": "djerj_f58e16cef79ac64f"
   }
 ]
